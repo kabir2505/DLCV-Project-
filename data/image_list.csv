@@ -1,0 +1,27 @@
+file,domain,coco_group,url,licence,credit
+coco_people_455448.jpg,photo,people,http://images.cocodataset.org/val2017/000000455448.jpg,Attribution-NonCommercial License,http://farm9.staticflickr.com/8445/7988611405_1493d60ef8_z.jpg
+coco_people_229601.jpg,photo,people,http://images.cocodataset.org/val2017/000000229601.jpg,Attribution-NonCommercial-ShareAlike License,http://farm4.staticflickr.com/3553/3616729912_2ab6c357a1_z.jpg
+coco_people_476514.jpg,photo,people,http://images.cocodataset.org/val2017/000000476514.jpg,Attribution-NonCommercial-ShareAlike License,http://farm9.staticflickr.com/8176/7947606390_a223ce24d6_z.jpg
+coco_people_235241.jpg,photo,people,http://images.cocodataset.org/val2017/000000235241.jpg,Attribution-NonCommercial License,http://farm9.staticflickr.com/8300/7741626994_724765d83a_z.jpg
+coco_people_570664.jpg,photo,people,http://images.cocodataset.org/val2017/000000570664.jpg,Attribution-ShareAlike License,http://farm1.staticflickr.com/208/508728978_915f97d63a_z.jpg
+coco_animals_82807.jpg,photo,animals,http://images.cocodataset.org/val2017/000000082807.jpg,Attribution-NonCommercial License,http://farm3.staticflickr.com/2452/3587602779_f549d14135_z.jpg
+coco_animals_149568.jpg,photo,animals,http://images.cocodataset.org/val2017/000000149568.jpg,Attribution-NonCommercial License,http://farm7.staticflickr.com/6122/5981569317_fdc21ca67a_z.jpg
+coco_animals_458755.jpg,photo,animals,http://images.cocodataset.org/val2017/000000458755.jpg,Attribution-NonCommercial-ShareAlike License,http://farm6.staticflickr.com/5119/5878453277_eea657a01d_z.jpg
+coco_animals_100510.jpg,photo,animals,http://images.cocodataset.org/val2017/000000100510.jpg,Attribution License,http://farm6.staticflickr.com/5547/9059818049_548550bd8f_z.jpg
+coco_animals_568690.jpg,photo,animals,http://images.cocodataset.org/val2017/000000568690.jpg,Attribution-NonCommercial-ShareAlike License,http://farm7.staticflickr.com/6076/6049039921_82e3908f2d_z.jpg
+coco_vehicles_400803.jpg,photo,vehicles,http://images.cocodataset.org/val2017/000000400803.jpg,Attribution License,http://farm2.staticflickr.com/1153/4611657921_86a8cab295_z.jpg
+coco_vehicles_439623.jpg,photo,vehicles,http://images.cocodataset.org/val2017/000000439623.jpg,Attribution-NonCommercial-ShareAlike License,http://farm5.staticflickr.com/4122/4778652256_33e264bef6_z.jpg
+coco_vehicles_566524.jpg,photo,vehicles,http://images.cocodataset.org/val2017/000000566524.jpg,Attribution License,http://farm9.staticflickr.com/8545/8707217553_ed8fb89032_z.jpg
+coco_vehicles_144300.jpg,photo,vehicles,http://images.cocodataset.org/val2017/000000144300.jpg,Attribution-NonCommercial-ShareAlike License,http://farm6.staticflickr.com/5550/9892048765_eefdf27946_z.jpg
+coco_vehicles_99054.jpg,photo,vehicles,http://images.cocodataset.org/val2017/000000099054.jpg,Attribution-ShareAlike License,http://farm5.staticflickr.com/4033/5162745508_9bc949f49f_z.jpg
+coco_furniture_399655.jpg,photo,furniture,http://images.cocodataset.org/val2017/000000399655.jpg,Attribution-NonCommercial-ShareAlike License,http://farm2.staticflickr.com/1070/952554109_c81471e4fb_z.jpg
+coco_furniture_453001.jpg,photo,furniture,http://images.cocodataset.org/val2017/000000453001.jpg,Attribution-NonCommercial-ShareAlike License,http://farm3.staticflickr.com/2049/2036297110_8e15a84fa5_z.jpg
+coco_furniture_309678.jpg,photo,furniture,http://images.cocodataset.org/val2017/000000309678.jpg,Attribution-ShareAlike License,http://farm6.staticflickr.com/5186/5595616324_1e156fab6a_z.jpg
+coco_furniture_172877.jpg,photo,furniture,http://images.cocodataset.org/val2017/000000172877.jpg,Attribution License,http://farm1.staticflickr.com/47/140251613_8273657d16_z.jpg
+coco_furniture_40757.jpg,photo,furniture,http://images.cocodataset.org/val2017/000000040757.jpg,Attribution License,http://farm5.staticflickr.com/4066/4705721976_a7c6bc8e97_z.jpg
+stylized_the-market.jpg,stylized,-,https://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2022-02-21_The-market_by-David-Revoy.jpg,CC BY 4.0,"David Revoy, Pepper&Carrot"
+stylized_autumn-run.jpg,stylized,-,https://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2020-09-06_Autumn-Run_by-David-Revoy.jpg,CC BY 4.0,"David Revoy, Pepper&Carrot"
+stylized_cozy.jpg,stylized,-,https://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2023-11-22_Cozy_by-David-Revoy.jpg,CC BY 4.0,"David Revoy, Pepper&Carrot"
+stylized_rain-city.jpg,stylized,-,https://www.peppercarrot.com/0_sources/0ther/artworks/low-res/2022-12-06_Rain-City_by-David-Revoy.jpg,CC BY 4.0,"David Revoy, Pepper&Carrot"
+flat_street.png,flat,-,drawn by get_data.py,-,-
+flat_room.png,flat,-,drawn by get_data.py,-,-

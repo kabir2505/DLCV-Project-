@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+# submission zip is over GitHub's 100 MB file limit
+*.zip
+
+# assignment handout
+Project_*.pdf
+
+# big data files (see README, normally kept outside with CV_DATA)
+data/*.mat
+
+# only used for one figure
+outputs_no_planes/
+
+# report source and figures (only the compiled 22F3001138_report.pdf is kept)
+report/
