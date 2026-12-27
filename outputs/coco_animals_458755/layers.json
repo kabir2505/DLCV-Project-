@@ -1,0 +1,93 @@
+{
+ "image": "coco_animals_458755.jpg",
+ "num_segments": 6,
+ "num_layers": 8,
+ "unlabeled_fraction": 0.0021,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.7208,
+ "seg_seconds": 9.12,
+ "depth_seconds": 5.84,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.3872,
+   "disparity": 9.7212
+  },
+  {
+   "layer": 1,
+   "file": "01_animals_sheep.png",
+   "label": "sheep",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.1355,
+   "disparity": 7.8705
+  },
+  {
+   "layer": 2,
+   "file": "02_background_grass_plane2.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.995,
+   "area": 0.0166,
+   "disparity": 5.7315
+  },
+  {
+   "layer": 3,
+   "file": "03_animals_sheep.png",
+   "label": "sheep",
+   "group": "animals",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1431,
+   "disparity": 4.1992
+  },
+  {
+   "layer": 4,
+   "file": "04_background_grass_plane1.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.995,
+   "area": 0.1774,
+   "disparity": 4.009
+  },
+  {
+   "layer": 5,
+   "file": "05_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.898,
+   "area": 0.0136,
+   "disparity": 1.8606
+  },
+  {
+   "layer": 6,
+   "file": "06_background_grass_plane0.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.995,
+   "area": 0.1115,
+   "disparity": 1.2241
+  },
+  {
+   "layer": 7,
+   "file": "07_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.977,
+   "area": 0.0151,
+   "disparity": 0.3486
+  }
+ ]
+}

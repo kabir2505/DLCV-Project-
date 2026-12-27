@@ -1,0 +1,63 @@
+{
+ "image": "coco_furniture_40757.jpg",
+ "num_segments": 4,
+ "num_layers": 5,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.6587,
+ "seg_seconds": 7.52,
+ "depth_seconds": 2.32,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_furniture_bed.png",
+   "label": "bed",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.958,
+   "area": 0.4226,
+   "disparity": 8.5357
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1284,
+   "disparity": 6.0244
+  },
+  {
+   "layer": 2,
+   "file": "02_background_wall_plane1.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.0477,
+   "disparity": 4.4152
+  },
+  {
+   "layer": 3,
+   "file": "03_objects_tv.png",
+   "label": "tv",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.903,
+   "area": 0.0967,
+   "disparity": 3.771
+  },
+  {
+   "layer": 4,
+   "file": "04_background_wall_plane0.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.997,
+   "area": 0.3047,
+   "disparity": 2.2482
+  }
+ ]
+}

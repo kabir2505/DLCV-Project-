@@ -1,0 +1,73 @@
+{
+ "image": "stylized_rain-city.jpg",
+ "num_segments": 4,
+ "num_layers": 6,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.1721,
+ "seg_seconds": 9.16,
+ "depth_seconds": 2.58,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.99,
+   "area": 0.1018,
+   "disparity": 7.2569
+  },
+  {
+   "layer": 1,
+   "file": "01_objects_umbrella.png",
+   "label": "umbrella",
+   "group": "objects",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.056,
+   "disparity": 6.3415
+  },
+  {
+   "layer": 2,
+   "file": "02_background_building_plane2.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.992,
+   "area": 0.2597,
+   "disparity": 4.2446
+  },
+  {
+   "layer": 3,
+   "file": "03_background_building_plane1.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.992,
+   "area": 0.2743,
+   "disparity": 2.4525
+  },
+  {
+   "layer": 4,
+   "file": "04_background_building_plane0.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.992,
+   "area": 0.125,
+   "disparity": 0.6593
+  },
+  {
+   "layer": 5,
+   "file": "05_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.1832,
+   "disparity": 0.0
+  }
+ ]
+}

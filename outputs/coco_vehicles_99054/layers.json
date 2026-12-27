@@ -1,0 +1,143 @@
+{
+ "image": "coco_vehicles_99054.jpg",
+ "num_segments": 9,
+ "num_layers": 13,
+ "unlabeled_fraction": 0.3177,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.3249,
+ "seg_seconds": 15.59,
+ "depth_seconds": 3.51,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_road_plane3.png",
+   "label": "road",
+   "group": "background",
+   "plane": 3,
+   "score": 0.858,
+   "area": 0.0256,
+   "disparity": 9.2405
+  },
+  {
+   "layer": 1,
+   "file": "01_vehicles_airplane.png",
+   "label": "airplane",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.2474,
+   "disparity": 8.8485
+  },
+  {
+   "layer": 2,
+   "file": "02_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.995,
+   "area": 0.0045,
+   "disparity": 8.3566
+  },
+  {
+   "layer": 3,
+   "file": "03_background_building_plane2.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.988,
+   "area": 0.0194,
+   "disparity": 8.0307
+  },
+  {
+   "layer": 4,
+   "file": "04_background_road_plane2.png",
+   "label": "road",
+   "group": "background",
+   "plane": 2,
+   "score": 0.858,
+   "area": 0.1584,
+   "disparity": 7.6854
+  },
+  {
+   "layer": 5,
+   "file": "05_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.995,
+   "area": 0.0061,
+   "disparity": 7.5942
+  },
+  {
+   "layer": 6,
+   "file": "06_background_road_plane1.png",
+   "label": "road",
+   "group": "background",
+   "plane": 1,
+   "score": 0.858,
+   "area": 0.054,
+   "disparity": 4.2024
+  },
+  {
+   "layer": 7,
+   "file": "07_vehicles_truck.png",
+   "label": "truck",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.729,
+   "area": 0.0033,
+   "disparity": 3.0722
+  },
+  {
+   "layer": 8,
+   "file": "08_vehicles_airplane.png",
+   "label": "airplane",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.988,
+   "area": 0.0305,
+   "disparity": 1.5057
+  },
+  {
+   "layer": 9,
+   "file": "09_background_road_plane0.png",
+   "label": "road",
+   "group": "background",
+   "plane": 0,
+   "score": 0.858,
+   "area": 0.093,
+   "disparity": 1.2335
+  },
+  {
+   "layer": 10,
+   "file": "10_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.3053,
+   "disparity": 0.0
+  },
+  {
+   "layer": 11,
+   "file": "11_background_building_plane0.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.988,
+   "area": 0.0475,
+   "disparity": 0.0
+  },
+  {
+   "layer": 12,
+   "file": "12_background_mountain.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.895,
+   "area": 0.0049,
+   "disparity": 0.0
+  }
+ ]
+}

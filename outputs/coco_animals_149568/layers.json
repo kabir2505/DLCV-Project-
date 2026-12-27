@@ -1,0 +1,103 @@
+{
+ "image": "coco_animals_149568.jpg",
+ "num_segments": 6,
+ "num_layers": 9,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.3019,
+ "seg_seconds": 9.76,
+ "depth_seconds": 5.67,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_sand_plane3.png",
+   "label": "sand",
+   "group": "background",
+   "plane": 3,
+   "score": 0.985,
+   "area": 0.1721,
+   "disparity": 10.3129
+  },
+  {
+   "layer": 1,
+   "file": "01_animals_dog.png",
+   "label": "dog",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.994,
+   "area": 0.1714,
+   "disparity": 9.3785
+  },
+  {
+   "layer": 2,
+   "file": "02_background_sand_plane2.png",
+   "label": "sand",
+   "group": "background",
+   "plane": 2,
+   "score": 0.985,
+   "area": 0.1705,
+   "disparity": 7.1881
+  },
+  {
+   "layer": 3,
+   "file": "03_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0943,
+   "disparity": 6.6835
+  },
+  {
+   "layer": 4,
+   "file": "04_objects_frisbee.png",
+   "label": "frisbee",
+   "group": "objects",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0025,
+   "disparity": 4.7785
+  },
+  {
+   "layer": 5,
+   "file": "05_animals_dog.png",
+   "label": "dog",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.976,
+   "area": 0.0082,
+   "disparity": 4.3209
+  },
+  {
+   "layer": 6,
+   "file": "06_background_sand_plane1.png",
+   "label": "sand",
+   "group": "background",
+   "plane": 1,
+   "score": 0.985,
+   "area": 0.1606,
+   "disparity": 3.9353
+  },
+  {
+   "layer": 7,
+   "file": "07_background_sand_plane0.png",
+   "label": "sand",
+   "group": "background",
+   "plane": 0,
+   "score": 0.985,
+   "area": 0.1156,
+   "disparity": 1.0792
+  },
+  {
+   "layer": 8,
+   "file": "08_background_fence.png",
+   "label": "fence-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.99,
+   "area": 0.1047,
+   "disparity": 0.0919
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "image": "flat_street.png",
+ "num_segments": 3,
+ "num_layers": 7,
+ "unlabeled_fraction": 0.0766,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.0,
+ "seg_seconds": 8.89,
+ "depth_seconds": 5.01,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_mountain_plane3.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.887,
+   "area": 0.1406,
+   "disparity": 10.9203
+  },
+  {
+   "layer": 1,
+   "file": "01_background_mountain_plane2.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.887,
+   "area": 0.0684,
+   "disparity": 7.0621
+  },
+  {
+   "layer": 2,
+   "file": "02_background_sky_plane1.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.999,
+   "area": 0.0117,
+   "disparity": 4.309
+  },
+  {
+   "layer": 3,
+   "file": "03_background_mountain_plane1.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.887,
+   "area": 0.1152,
+   "disparity": 4.1111
+  },
+  {
+   "layer": 4,
+   "file": "04_background_house.png",
+   "label": "house",
+   "group": "background",
+   "plane": -1,
+   "score": 0.987,
+   "area": 0.1022,
+   "disparity": 3.3452
+  },
+  {
+   "layer": 5,
+   "file": "05_background_mountain_plane0.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.887,
+   "area": 0.1314,
+   "disparity": 1.1556
+  },
+  {
+   "layer": 6,
+   "file": "06_background_sky_plane0.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.999,
+   "area": 0.4304,
+   "disparity": 0.0
+  }
+ ]
+}

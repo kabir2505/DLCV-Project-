@@ -1,0 +1,163 @@
+{
+ "image": "stylized_cozy.jpg",
+ "num_segments": 12,
+ "num_layers": 15,
+ "unlabeled_fraction": 0.1077,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.4782,
+ "seg_seconds": 10.73,
+ "depth_seconds": 2.78,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_objects_cup.png",
+   "label": "cup",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.995,
+   "area": 0.006,
+   "disparity": 10.5999
+  },
+  {
+   "layer": 1,
+   "file": "01_objects_book.png",
+   "label": "book",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.998,
+   "area": 0.0345,
+   "disparity": 9.2845
+  },
+  {
+   "layer": 2,
+   "file": "02_background_pillow_plane3.png",
+   "label": "pillow",
+   "group": "background",
+   "plane": 3,
+   "score": 0.944,
+   "area": 0.1448,
+   "disparity": 9.0316
+  },
+  {
+   "layer": 3,
+   "file": "03_furniture_couch.png",
+   "label": "couch",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.751,
+   "area": 0.0699,
+   "disparity": 8.2912
+  },
+  {
+   "layer": 4,
+   "file": "04_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.942,
+   "area": 0.0081,
+   "disparity": 7.8317
+  },
+  {
+   "layer": 5,
+   "file": "05_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.994,
+   "area": 0.2408,
+   "disparity": 7.8014
+  },
+  {
+   "layer": 6,
+   "file": "06_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.964,
+   "area": 0.0146,
+   "disparity": 7.5953
+  },
+  {
+   "layer": 7,
+   "file": "07_background_pillow_plane2.png",
+   "label": "pillow",
+   "group": "background",
+   "plane": 2,
+   "score": 0.944,
+   "area": 0.0926,
+   "disparity": 7.2359
+  },
+  {
+   "layer": 8,
+   "file": "08_background_window_plane2.png",
+   "label": "window-other",
+   "group": "background",
+   "plane": 2,
+   "score": 0.987,
+   "area": 0.0266,
+   "disparity": 5.8723
+  },
+  {
+   "layer": 9,
+   "file": "09_background_light.png",
+   "label": "light",
+   "group": "background",
+   "plane": -1,
+   "score": 0.983,
+   "area": 0.0131,
+   "disparity": 4.9655
+  },
+  {
+   "layer": 10,
+   "file": "10_furniture_shelf.png",
+   "label": "shelf",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.971,
+   "area": 0.0538,
+   "disparity": 4.7223
+  },
+  {
+   "layer": 11,
+   "file": "11_background_curtain.png",
+   "label": "curtain",
+   "group": "background",
+   "plane": -1,
+   "score": 0.975,
+   "area": 0.0948,
+   "disparity": 4.2814
+  },
+  {
+   "layer": 12,
+   "file": "12_background_window_plane1.png",
+   "label": "window-other",
+   "group": "background",
+   "plane": 1,
+   "score": 0.987,
+   "area": 0.0174,
+   "disparity": 4.2291
+  },
+  {
+   "layer": 13,
+   "file": "13_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.939,
+   "area": 0.0036,
+   "disparity": 3.3111
+  },
+  {
+   "layer": 14,
+   "file": "14_background_window_plane0.png",
+   "label": "window-other",
+   "group": "background",
+   "plane": 0,
+   "score": 0.987,
+   "area": 0.1794,
+   "disparity": 0.0
+  }
+ ]
+}

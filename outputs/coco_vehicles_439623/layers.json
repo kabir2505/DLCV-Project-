@@ -1,0 +1,163 @@
+{
+ "image": "coco_vehicles_439623.jpg",
+ "num_segments": 11,
+ "num_layers": 15,
+ "unlabeled_fraction": 0.0019,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.278,
+ "seg_seconds": 8.8,
+ "depth_seconds": 5.4,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_pavement_plane3.png",
+   "label": "pavement-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.997,
+   "area": 0.1569,
+   "disparity": 10.2733
+  },
+  {
+   "layer": 1,
+   "file": "01_objects_fire_hydrant.png",
+   "label": "fire hydrant",
+   "group": "objects",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1727,
+   "disparity": 9.9573
+  },
+  {
+   "layer": 2,
+   "file": "02_background_pavement_plane2.png",
+   "label": "pavement-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.997,
+   "area": 0.1229,
+   "disparity": 7.137
+  },
+  {
+   "layer": 3,
+   "file": "03_background_road_plane2.png",
+   "label": "road",
+   "group": "background",
+   "plane": 2,
+   "score": 0.997,
+   "area": 0.0118,
+   "disparity": 5.8527
+  },
+  {
+   "layer": 4,
+   "file": "04_background_pavement_plane1.png",
+   "label": "pavement-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.0815,
+   "disparity": 3.7547
+  },
+  {
+   "layer": 5,
+   "file": "05_background_road_plane1.png",
+   "label": "road",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.0645,
+   "disparity": 3.5134
+  },
+  {
+   "layer": 6,
+   "file": "06_vehicles_car.png",
+   "label": "car",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0718,
+   "disparity": 2.7438
+  },
+  {
+   "layer": 7,
+   "file": "07_background_building.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.805,
+   "area": 0.0367,
+   "disparity": 2.3304
+  },
+  {
+   "layer": 8,
+   "file": "08_background_road_plane0.png",
+   "label": "road",
+   "group": "background",
+   "plane": 0,
+   "score": 0.997,
+   "area": 0.0273,
+   "disparity": 1.1988
+  },
+  {
+   "layer": 9,
+   "file": "09_vehicles_car.png",
+   "label": "car",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.998,
+   "area": 0.0025,
+   "disparity": 0.7505
+  },
+  {
+   "layer": 10,
+   "file": "10_vehicles_car.png",
+   "label": "car",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0082,
+   "disparity": 0.4491
+  },
+  {
+   "layer": 11,
+   "file": "11_vehicles_car.png",
+   "label": "car",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.998,
+   "area": 0.003,
+   "disparity": 0.1818
+  },
+  {
+   "layer": 12,
+   "file": "12_background_house.png",
+   "label": "house",
+   "group": "background",
+   "plane": -1,
+   "score": 0.883,
+   "area": 0.006,
+   "disparity": 0.061
+  },
+  {
+   "layer": 13,
+   "file": "13_background_tree.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.1939,
+   "disparity": 0.0607
+  },
+  {
+   "layer": 14,
+   "file": "14_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0403,
+   "disparity": 0.0
+  }
+ ]
+}

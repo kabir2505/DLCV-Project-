@@ -1,0 +1,123 @@
+{
+ "image": "coco_vehicles_144300.jpg",
+ "num_segments": 9,
+ "num_layers": 11,
+ "unlabeled_fraction": 0.0031,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.68,
+ "seg_seconds": 8.9,
+ "depth_seconds": 2.31,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_vehicles_motorcycle.png",
+   "label": "motorcycle",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.4069,
+   "disparity": 8.3937
+  },
+  {
+   "layer": 1,
+   "file": "01_background_road_plane3.png",
+   "label": "road",
+   "group": "background",
+   "plane": 3,
+   "score": 0.963,
+   "area": 0.1575,
+   "disparity": 8.2933
+  },
+  {
+   "layer": 2,
+   "file": "02_background_road_plane2.png",
+   "label": "road",
+   "group": "background",
+   "plane": 2,
+   "score": 0.963,
+   "area": 0.0457,
+   "disparity": 6.0974
+  },
+  {
+   "layer": 3,
+   "file": "03_vehicles_bus.png",
+   "label": "bus",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.947,
+   "area": 0.1644,
+   "disparity": 4.2696
+  },
+  {
+   "layer": 4,
+   "file": "04_background_road_plane1.png",
+   "label": "road",
+   "group": "background",
+   "plane": 1,
+   "score": 0.963,
+   "area": 0.0377,
+   "disparity": 3.2349
+  },
+  {
+   "layer": 5,
+   "file": "05_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0111,
+   "disparity": 2.0946
+  },
+  {
+   "layer": 6,
+   "file": "06_vehicles_truck.png",
+   "label": "truck",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.975,
+   "area": 0.0401,
+   "disparity": 2.0654
+  },
+  {
+   "layer": 7,
+   "file": "07_vehicles_bus.png",
+   "label": "bus",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.664,
+   "area": 0.0178,
+   "disparity": 2.008
+  },
+  {
+   "layer": 8,
+   "file": "08_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0098,
+   "disparity": 1.8529
+  },
+  {
+   "layer": 9,
+   "file": "09_vehicles_car.png",
+   "label": "car",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.974,
+   "area": 0.0033,
+   "disparity": 0.3787
+  },
+  {
+   "layer": 10,
+   "file": "10_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.1057,
+   "disparity": 0.0
+  }
+ ]
+}

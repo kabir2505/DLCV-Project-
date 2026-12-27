@@ -1,0 +1,210 @@
+[
+ {
+  "image": "coco_animals_100510.jpg",
+  "sigma": 24.0,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.8017,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.9393
+ },
+ {
+  "image": "coco_animals_149568.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.8534,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.0649
+ },
+ {
+  "image": "coco_animals_458755.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.0751,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.2343
+ },
+ {
+  "image": "coco_animals_568690.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.519,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.5872
+ },
+ {
+  "image": "coco_animals_82807.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 2.8315,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 3.0909
+ },
+ {
+  "image": "coco_furniture_172877.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.6741,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.76
+ },
+ {
+  "image": "coco_furniture_309678.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.7196,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.9401
+ },
+ {
+  "image": "coco_furniture_399655.jpg",
+  "sigma": 20.0,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.1918,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.3298
+ },
+ {
+  "image": "coco_furniture_40757.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.7658,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.8204
+ },
+ {
+  "image": "coco_furniture_453001.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.0701,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.2749
+ },
+ {
+  "image": "coco_people_229601.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.7047,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.8361
+ },
+ {
+  "image": "coco_people_235241.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.7195,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.8219
+ },
+ {
+  "image": "coco_people_455448.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.7294,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.8234
+ },
+ {
+  "image": "coco_people_476514.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.4846,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.7908
+ },
+ {
+  "image": "coco_people_570664.jpg",
+  "sigma": 20.0,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.906,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.0924
+ },
+ {
+  "image": "coco_vehicles_144300.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.9217,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.0255
+ },
+ {
+  "image": "coco_vehicles_400803.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.6665,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.7401
+ },
+ {
+  "image": "coco_vehicles_439623.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.7363,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.9049
+ },
+ {
+  "image": "coco_vehicles_566524.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.2522,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.3669
+ },
+ {
+  "image": "coco_vehicles_99054.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.424,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.5148
+ },
+ {
+  "image": "flat_room.png",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.4125,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.4168
+ },
+ {
+  "image": "flat_street.png",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.4525,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.5029
+ },
+ {
+  "image": "stylized_autumn-run.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.3244,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.4048
+ },
+ {
+  "image": "stylized_cozy.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.6725,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.8117
+ },
+ {
+  "image": "stylized_rain-city.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 1.1744,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 1.2702
+ },
+ {
+  "image": "stylized_the-market.jpg",
+  "sigma": 25.6,
+  "global_recon_error": 2.220446049250313e-16,
+  "global_shading_variation": 0.5524,
+  "layered_recon_error": 2.220446049250313e-16,
+  "layered_shading_variation": 0.7389
+ }
+]

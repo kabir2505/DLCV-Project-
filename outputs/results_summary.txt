@@ -1,0 +1,93 @@
+images: 26 (photos 20)
+all partitions ok: True; max recon error (0-255): 0.0
+layers per image (with planes): mean 10.7, min 4, max 21
+segments per image before planes: mean 7.5; images with at least one split region: 22
+photos only: layers mean 10.9
+unlabeled fraction (before filling): mean 0.073, max 1.000
+seg seconds mean 9.3, depth seconds mean 4.0
+inpainted fraction: mean 0.362, max 0.816
+layers per group (all images): people 35, animals 10, vehicles 14, furniture 21, objects 23, background 174
+depth check on the flat scenes (pairs known from the drawing):
+  flat_street: 7/7 known pairs right; wrong: []; order by median disparity (near->far): ['car', 'road', 'person', 'tree', 'grass', 'house', 'hills', 'sky']
+  flat_room: 4/4 known pairs right; wrong: []; order by median disparity (near->far): ['cat', 'floor', 'chair', 'table', 'wall']
+per domain: n, mean segments, mean layers, mean unlabeled, mean inpainted, mean seg s, mean depth s
+  photo     20   8.0  10.9 0.036 0.433   9.0   4.0
+  painting   4   7.8  12.0 0.027 0.183  10.6   3.2
+  flat       2   2.0   5.5 0.538 0.000  10.0   5.2
+
+per image: name, layers, groups
+  coco_animals_100510.jpg: 15 layers: grass-merged[p3], grass-merged[p2], horse, person, grass-merged[p1], fence-merged[p1], grass-merged[p0], tree-merged, person, wall-wood, person, wall-other-merged, fence-merged[p0], window-other, bench
+  coco_animals_149568.jpg: 9 layers: sand[p3], dog, sand[p2], person, frisbee, dog, sand[p1], sand[p0], fence-merged
+  coco_animals_458755.jpg: 8 layers: person, sheep, grass-merged[p2], sheep, grass-merged[p1], person, grass-merged[p0], person
+  coco_animals_568690.jpg: 10 layers: toilet, floor-other-merged[p1], cat, curtain[p1], wall-other-merged[p1], wall-tile[p1], curtain[p0], floor-other-merged[p0], wall-other-merged[p0], wall-tile[p0]
+  coco_animals_82807.jpg: 11 layers: cake, bowl, table-merged, dining table, dog, chair, floor-other-merged, window-other, light, door-stuff, wall-other-merged
+  coco_furniture_172877.jpg: 8 layers: couch, person, cabinet-merged, tie, bottle, light, tv, wall-other-merged
+  coco_furniture_309678.jpg: 12 layers: floor-other-merged[p3], person, paper-merged[p3], food-other-merged[p3], paper-merged[p2], table-merged, food-other-merged[p2], floor-other-merged[p2], paper-merged[p1], food-other-merged[p1], floor-other-merged[p1], floor-other-merged[p0]
+  coco_furniture_399655.jpg: 6 layers: wall-wood[p3], wall-wood[p2], dog, couch, wall-wood[p1], wall-wood[p0]
+  coco_furniture_40757.jpg: 5 layers: bed, person, wall-other-merged[p1], tv, wall-other-merged[p0]
+  coco_furniture_453001.jpg: 21 layers: tree-merged[p3], bench, person, tree-merged[p2], pavement-merged[p2], suitcase, person, pavement-merged[p1], tree-merged[p1], wall-other-merged[p1], potted plant, potted plant, potted plant, potted plant, potted plant, wall-other-merged[p0], tree-merged[p0], fence-merged, flower, roof, sky-other-merged
+  coco_people_229601.jpg: 14 layers: playingfield[p3], person, baseball glove, person, playingfield[p2], playingfield[p1], person, person, playingfield[p0], person, tree-merged, fence-merged, light, sky-other-merged
+  coco_people_235241.jpg: 8 layers: frisbee, person, person, person, umbrella, person, person, sky-other-merged
+  coco_people_455448.jpg: 5 layers: cake, paper-merged, person, handbag, floor-other-merged
+  coco_people_476514.jpg: 9 layers: grass-merged[p3], person, handbag, umbrella, person, grass-merged[p2], grass-merged[p1], tree-merged[p1], tree-merged[p0]
+  coco_people_570664.jpg: 17 layers: cat, window-blind[p3], person, window-blind[p2], wall-other-merged[p2], cardboard[p2], cat, cardboard[p1], wall-other-merged[p1], floor-other-merged[p1], rug-merged[p1], rug-merged[p0], door-stuff, wall-other-merged[p0], floor-other-merged[p0], wall-wood, shelf
+  coco_vehicles_144300.jpg: 11 layers: motorcycle, road[p3], road[p2], bus, road[p1], person, truck, bus, person, car, sky-other-merged
+  coco_vehicles_400803.jpg: 4 layers: sea[p3], person, boat, sea[p0]
+  coco_vehicles_439623.jpg: 15 layers: pavement-merged[p3], fire hydrant, pavement-merged[p2], road[p2], pavement-merged[p1], road[p1], car, building-other-merged, road[p0], car, car, car, house, tree-merged, sky-other-merged
+  coco_vehicles_566524.jpg: 17 layers: pavement-merged[p3], pavement-merged[p2], gravel[p2], railroad[p2], pavement-merged[p1], gravel[p1], railroad[p1], train, railroad[p0], gravel[p0], fence-merged, pavement-merged[p0], person, mountain-merged, sea, sand, sky-other-merged
+  coco_vehicles_99054.jpg: 13 layers: road[p3], airplane, person, building-other-merged[p2], road[p2], person, road[p1], truck, airplane, road[p0], sky-other-merged, building-other-merged[p0], mountain-merged
+  flat_room.png: 4 layers: unknown[p3], unknown[p2], unknown[p1], unknown[p0]
+  flat_street.png: 7 layers: mountain-merged[p3], mountain-merged[p2], sky-other-merged[p1], mountain-merged[p1], house, mountain-merged[p0], sky-other-merged[p0]
+  stylized_autumn-run.jpg: 12 layers: grass-merged[p3], water-other[p3], water-other[p2], grass-merged[p2], tree-merged[p2], teddy bear, tree-merged[p1], grass-merged[p1], tree-merged[p0], grass-merged[p0], mountain-merged, sky-other-merged
+  stylized_cozy.jpg: 15 layers: cup, book, pillow[p3], couch, potted plant, person, potted plant, pillow[p2], window-other[p2], light, shelf, curtain, window-other[p1], potted plant, window-other[p0]
+  stylized_rain-city.jpg: 6 layers: person, umbrella, building-other-merged[p2], building-other-merged[p1], building-other-merged[p0], sky-other-merged
+  stylized_the-market.jpg: 15 layers: tree-merged[p3], tree-merged[p2], building-other-merged, fruit, floor-other-merged, teddy bear, table-merged, wall-other-merged[p2], stairs[p2], stairs[p1], tree-merged[p1], wall-other-merged[p1], person, stairs[p0], wall-other-merged[p0]
+
+intrinsic: max recon error global 2.22e-16 layered 2.22e-16
+  flat_room.png: shading variation global 0.4125, layered 0.4168
+  flat_street.png: shading variation global 0.4525, layered 0.5029
+  mean shading variation over photos: global 1.1023, layered 1.2479
+
+NYU (kind, pairs, method, accuracy [95% CI], n_pairs, n_images)
+  gt_masks       all       small_median    0.965 [0.960, 0.969] 35218 300
+  gt_masks       all       small_mean      0.962 [0.958, 0.967] 35218 300
+  gt_masks       all       small_p90       0.941 [0.936, 0.946] 35218 300
+  gt_masks       all       base_median     0.971 [0.967, 0.976] 35218 300
+  gt_masks       all       base_mean       0.968 [0.964, 0.973] 35218 300
+  gt_masks       all       base_p90        0.948 [0.943, 0.954] 35218 300
+  gt_masks       all       lower_in_image  0.771 [0.757, 0.785] 35218 300
+  gt_masks       adjacent  small_median    0.965 [0.958, 0.970] 4364 300
+  gt_masks       adjacent  small_mean      0.959 [0.952, 0.966] 4364 300
+  gt_masks       adjacent  small_p90       0.898 [0.885, 0.909] 4364 300
+  gt_masks       adjacent  base_median     0.971 [0.965, 0.976] 4364 300
+  gt_masks       adjacent  base_mean       0.965 [0.958, 0.972] 4364 300
+  gt_masks       adjacent  base_p90        0.905 [0.892, 0.916] 4364 300
+  gt_masks       adjacent  lower_in_image  0.741 [0.726, 0.756] 4364 300
+  pred_segments  all       small_median    0.959 [0.950, 0.965] 22939 299
+  pred_segments  all       small_mean      0.950 [0.941, 0.957] 22939 299
+  pred_segments  all       small_p90       0.913 [0.904, 0.922] 22939 299
+  pred_segments  all       base_median     0.966 [0.958, 0.972] 22939 299
+  pred_segments  all       base_mean       0.957 [0.949, 0.964] 22939 299
+  pred_segments  all       base_p90        0.919 [0.909, 0.927] 22939 299
+  pred_segments  all       lower_in_image  0.749 [0.713, 0.783] 22939 299
+  pred_segments  adjacent  small_median    0.958 [0.950, 0.965] 6236 299
+  pred_segments  adjacent  small_mean      0.939 [0.930, 0.947] 6236 299
+  pred_segments  adjacent  small_p90       0.851 [0.835, 0.866] 6236 299
+  pred_segments  adjacent  base_median     0.968 [0.962, 0.974] 6236 299
+  pred_segments  adjacent  base_mean       0.947 [0.938, 0.954] 6236 299
+  pred_segments  adjacent  base_p90        0.857 [0.841, 0.872] 6236 299
+  pred_segments  adjacent  lower_in_image  0.732 [0.713, 0.749] 6236 299
+  pred_planes    all       small_median    0.959 [0.951, 0.966] 32614 300
+  pred_planes    all       small_mean      0.953 [0.945, 0.961] 32614 300
+  pred_planes    all       small_p90       0.927 [0.919, 0.935] 32614 300
+  pred_planes    all       base_median     0.966 [0.959, 0.972] 32614 300
+  pred_planes    all       base_mean       0.961 [0.953, 0.967] 32614 300
+  pred_planes    all       base_p90        0.933 [0.925, 0.941] 32614 300
+  pred_planes    all       lower_in_image  0.749 [0.721, 0.776] 32614 300
+  pred_planes    adjacent  small_median    0.955 [0.947, 0.962] 8882 300
+  pred_planes    adjacent  small_mean      0.945 [0.936, 0.952] 8882 300
+  pred_planes    adjacent  small_p90       0.881 [0.869, 0.892] 8882 300
+  pred_planes    adjacent  base_median     0.965 [0.959, 0.970] 8882 300
+  pred_planes    adjacent  base_mean       0.955 [0.948, 0.961] 8882 300
+  pred_planes    adjacent  base_p90        0.889 [0.878, 0.900] 8882 300
+  pred_planes    adjacent  lower_in_image  0.728 [0.713, 0.742] 8882 300

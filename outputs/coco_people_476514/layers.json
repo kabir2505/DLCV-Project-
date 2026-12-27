@@ -1,0 +1,103 @@
+{
+ "image": "coco_people_476514.jpg",
+ "num_segments": 6,
+ "num_layers": 9,
+ "unlabeled_fraction": 0.0017,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.4585,
+ "seg_seconds": 8.29,
+ "depth_seconds": 2.32,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_grass_plane3.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.997,
+   "area": 0.0668,
+   "disparity": 7.4842
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.2289,
+   "disparity": 7.2909
+  },
+  {
+   "layer": 2,
+   "file": "02_objects_handbag.png",
+   "label": "handbag",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.87,
+   "area": 0.0037,
+   "disparity": 6.9698
+  },
+  {
+   "layer": 3,
+   "file": "03_objects_umbrella.png",
+   "label": "umbrella",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0567,
+   "disparity": 5.2257
+  },
+  {
+   "layer": 4,
+   "file": "04_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.1422,
+   "disparity": 5.0451
+  },
+  {
+   "layer": 5,
+   "file": "05_background_grass_plane2.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.997,
+   "area": 0.0664,
+   "disparity": 5.0237
+  },
+  {
+   "layer": 6,
+   "file": "06_background_grass_plane1.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.117,
+   "disparity": 2.4608
+  },
+  {
+   "layer": 7,
+   "file": "07_background_tree_plane1.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.982,
+   "area": 0.0755,
+   "disparity": 1.7252
+  },
+  {
+   "layer": 8,
+   "file": "08_background_tree_plane0.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.982,
+   "area": 0.2427,
+   "disparity": 0.9771
+  }
+ ]
+}

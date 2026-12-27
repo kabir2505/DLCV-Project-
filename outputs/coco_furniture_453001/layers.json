@@ -1,0 +1,223 @@
+{
+ "image": "coco_furniture_453001.jpg",
+ "num_segments": 16,
+ "num_layers": 21,
+ "unlabeled_fraction": 0.0202,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.3377,
+ "seg_seconds": 11.39,
+ "depth_seconds": 4.82,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_tree_plane3.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.98,
+   "area": 0.034,
+   "disparity": 11.6326
+  },
+  {
+   "layer": 1,
+   "file": "01_objects_bench.png",
+   "label": "bench",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.985,
+   "area": 0.0619,
+   "disparity": 8.3683
+  },
+  {
+   "layer": 2,
+   "file": "02_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1085,
+   "disparity": 8.2758
+  },
+  {
+   "layer": 3,
+   "file": "03_background_tree_plane2.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.98,
+   "area": 0.0685,
+   "disparity": 8.2334
+  },
+  {
+   "layer": 4,
+   "file": "04_background_pavement_plane2.png",
+   "label": "pavement-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.966,
+   "area": 0.0898,
+   "disparity": 7.9945
+  },
+  {
+   "layer": 5,
+   "file": "05_objects_suitcase.png",
+   "label": "suitcase",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0252,
+   "disparity": 6.6782
+  },
+  {
+   "layer": 6,
+   "file": "06_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0459,
+   "disparity": 4.8824
+  },
+  {
+   "layer": 7,
+   "file": "07_background_pavement_plane1.png",
+   "label": "pavement-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.966,
+   "area": 0.0691,
+   "disparity": 4.8091
+  },
+  {
+   "layer": 8,
+   "file": "08_background_tree_plane1.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.98,
+   "area": 0.165,
+   "disparity": 4.2583
+  },
+  {
+   "layer": 9,
+   "file": "09_background_wall_plane1.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.978,
+   "area": 0.0812,
+   "disparity": 4.0194
+  },
+  {
+   "layer": 10,
+   "file": "10_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.983,
+   "area": 0.0146,
+   "disparity": 3.8604
+  },
+  {
+   "layer": 11,
+   "file": "11_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.726,
+   "area": 0.008,
+   "disparity": 3.1706
+  },
+  {
+   "layer": 12,
+   "file": "12_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.921,
+   "area": 0.0128,
+   "disparity": 3.0988
+  },
+  {
+   "layer": 13,
+   "file": "13_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.937,
+   "area": 0.0069,
+   "disparity": 2.8813
+  },
+  {
+   "layer": 14,
+   "file": "14_furniture_potted_plant.png",
+   "label": "potted plant",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.755,
+   "area": 0.0115,
+   "disparity": 2.7407
+  },
+  {
+   "layer": 15,
+   "file": "15_background_wall_plane0.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.978,
+   "area": 0.0256,
+   "disparity": 1.9378
+  },
+  {
+   "layer": 16,
+   "file": "16_background_tree_plane0.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.98,
+   "area": 0.136,
+   "disparity": 1.5757
+  },
+  {
+   "layer": 17,
+   "file": "17_background_fence.png",
+   "label": "fence-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.835,
+   "area": 0.012,
+   "disparity": 1.2108
+  },
+  {
+   "layer": 18,
+   "file": "18_background_flower.png",
+   "label": "flower",
+   "group": "background",
+   "plane": -1,
+   "score": 0.913,
+   "area": 0.0034,
+   "disparity": 1.1079
+  },
+  {
+   "layer": 19,
+   "file": "19_background_roof.png",
+   "label": "roof",
+   "group": "background",
+   "plane": -1,
+   "score": 0.947,
+   "area": 0.0076,
+   "disparity": 0.5713
+  },
+  {
+   "layer": 20,
+   "file": "20_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.987,
+   "area": 0.0123,
+   "disparity": 0.0
+  }
+ ]
+}

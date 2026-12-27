@@ -1,0 +1,183 @@
+{
+ "image": "coco_people_570664.jpg",
+ "num_segments": 11,
+ "num_layers": 17,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.4552,
+ "seg_seconds": 5.36,
+ "depth_seconds": 3.16,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_animals_cat.png",
+   "label": "cat",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.1517,
+   "disparity": 9.0914
+  },
+  {
+   "layer": 1,
+   "file": "01_background_window-blind_plane3.png",
+   "label": "window-blind",
+   "group": "background",
+   "plane": 3,
+   "score": 0.955,
+   "area": 0.0289,
+   "disparity": 8.0674
+  },
+  {
+   "layer": 2,
+   "file": "02_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.1249,
+   "disparity": 7.5179
+  },
+  {
+   "layer": 3,
+   "file": "03_background_window-blind_plane2.png",
+   "label": "window-blind",
+   "group": "background",
+   "plane": 2,
+   "score": 0.955,
+   "area": 0.0656,
+   "disparity": 6.8195
+  },
+  {
+   "layer": 4,
+   "file": "04_background_wall_plane2.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.994,
+   "area": 0.0502,
+   "disparity": 5.885
+  },
+  {
+   "layer": 5,
+   "file": "05_background_cardboard_plane2.png",
+   "label": "cardboard",
+   "group": "background",
+   "plane": 2,
+   "score": 0.96,
+   "area": 0.0104,
+   "disparity": 5.2961
+  },
+  {
+   "layer": 6,
+   "file": "06_animals_cat.png",
+   "label": "cat",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.0762,
+   "disparity": 4.974
+  },
+  {
+   "layer": 7,
+   "file": "07_background_cardboard_plane1.png",
+   "label": "cardboard",
+   "group": "background",
+   "plane": 1,
+   "score": 0.96,
+   "area": 0.013,
+   "disparity": 4.8517
+  },
+  {
+   "layer": 8,
+   "file": "08_background_wall_plane1.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.994,
+   "area": 0.069,
+   "disparity": 4.2986
+  },
+  {
+   "layer": 9,
+   "file": "09_background_floor_plane1.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.992,
+   "area": 0.113,
+   "disparity": 3.7656
+  },
+  {
+   "layer": 10,
+   "file": "10_background_rug_plane1.png",
+   "label": "rug-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.994,
+   "area": 0.056,
+   "disparity": 2.9353
+  },
+  {
+   "layer": 11,
+   "file": "11_background_rug_plane0.png",
+   "label": "rug-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.994,
+   "area": 0.0465,
+   "disparity": 2.1207
+  },
+  {
+   "layer": 12,
+   "file": "12_background_door.png",
+   "label": "door-stuff",
+   "group": "background",
+   "plane": -1,
+   "score": 0.908,
+   "area": 0.0236,
+   "disparity": 2.0504
+  },
+  {
+   "layer": 13,
+   "file": "13_background_wall_plane0.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.994,
+   "area": 0.0491,
+   "disparity": 1.5219
+  },
+  {
+   "layer": 14,
+   "file": "14_background_floor_plane0.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.992,
+   "area": 0.0581,
+   "disparity": 1.3873
+  },
+  {
+   "layer": 15,
+   "file": "15_background_wall-wood.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": -1,
+   "score": 0.66,
+   "area": 0.0032,
+   "disparity": 1.1033
+  },
+  {
+   "layer": 16,
+   "file": "16_furniture_shelf.png",
+   "label": "shelf",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.952,
+   "area": 0.0607,
+   "disparity": 0.5401
+  }
+ ]
+}

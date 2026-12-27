@@ -1,0 +1,73 @@
+{
+ "image": "coco_furniture_399655.jpg",
+ "num_segments": 3,
+ "num_layers": 6,
+ "unlabeled_fraction": 0.2452,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.7699,
+ "seg_seconds": 5.46,
+ "depth_seconds": 3.85,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_wall-wood_plane3.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": 3,
+   "score": 0.968,
+   "area": 0.0328,
+   "disparity": 9.4282
+  },
+  {
+   "layer": 1,
+   "file": "01_background_wall-wood_plane2.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": 2,
+   "score": 0.968,
+   "area": 0.1085,
+   "disparity": 7.7994
+  },
+  {
+   "layer": 2,
+   "file": "02_animals_dog.png",
+   "label": "dog",
+   "group": "animals",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.3342,
+   "disparity": 7.0285
+  },
+  {
+   "layer": 3,
+   "file": "03_furniture_couch.png",
+   "label": "couch",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.947,
+   "area": 0.3904,
+   "disparity": 5.8113
+  },
+  {
+   "layer": 4,
+   "file": "04_background_wall-wood_plane1.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": 1,
+   "score": 0.968,
+   "area": 0.0112,
+   "disparity": 4.1228
+  },
+  {
+   "layer": 5,
+   "file": "05_background_wall-wood_plane0.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": 0,
+   "score": 0.968,
+   "area": 0.1229,
+   "disparity": 1.0221
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "image": "flat_room.png",
+ "num_segments": 1,
+ "num_layers": 4,
+ "unlabeled_fraction": 1.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.0,
+ "seg_seconds": 11.12,
+ "depth_seconds": 5.42,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_unknown_plane3.png",
+   "label": "unknown",
+   "group": "background",
+   "plane": 3,
+   "score": 0.0,
+   "area": 0.073,
+   "disparity": 10.4536
+  },
+  {
+   "layer": 1,
+   "file": "01_background_unknown_plane2.png",
+   "label": "unknown",
+   "group": "background",
+   "plane": 2,
+   "score": 0.0,
+   "area": 0.0722,
+   "disparity": 8.1877
+  },
+  {
+   "layer": 2,
+   "file": "02_background_unknown_plane1.png",
+   "label": "unknown",
+   "group": "background",
+   "plane": 1,
+   "score": 0.0,
+   "area": 0.0874,
+   "disparity": 4.9144
+  },
+  {
+   "layer": 3,
+   "file": "03_background_unknown_plane0.png",
+   "label": "unknown",
+   "group": "background",
+   "plane": 0,
+   "score": 0.0,
+   "area": 0.7674,
+   "disparity": 2.032
+  }
+ ]
+}

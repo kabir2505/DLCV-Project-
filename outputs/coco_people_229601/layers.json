@@ -1,0 +1,153 @@
+{
+ "image": "coco_people_229601.jpg",
+ "num_segments": 11,
+ "num_layers": 14,
+ "unlabeled_fraction": 0.0037,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.1572,
+ "seg_seconds": 8.02,
+ "depth_seconds": 2.98,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_playingfield_plane3.png",
+   "label": "playingfield",
+   "group": "background",
+   "plane": 3,
+   "score": 0.883,
+   "area": 0.1755,
+   "disparity": 11.8792
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0654,
+   "disparity": 8.992
+  },
+  {
+   "layer": 2,
+   "file": "02_objects_baseball_glove.png",
+   "label": "baseball glove",
+   "group": "objects",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0025,
+   "disparity": 8.9918
+  },
+  {
+   "layer": 3,
+   "file": "03_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0473,
+   "disparity": 8.4678
+  },
+  {
+   "layer": 4,
+   "file": "04_background_playingfield_plane2.png",
+   "label": "playingfield",
+   "group": "background",
+   "plane": 2,
+   "score": 0.883,
+   "area": 0.1623,
+   "disparity": 8.327
+  },
+  {
+   "layer": 5,
+   "file": "05_background_playingfield_plane1.png",
+   "label": "playingfield",
+   "group": "background",
+   "plane": 1,
+   "score": 0.883,
+   "area": 0.1376,
+   "disparity": 4.6875
+  },
+  {
+   "layer": 6,
+   "file": "06_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.992,
+   "area": 0.0032,
+   "disparity": 2.8252
+  },
+  {
+   "layer": 7,
+   "file": "07_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0048,
+   "disparity": 1.9168
+  },
+  {
+   "layer": 8,
+   "file": "08_background_playingfield_plane0.png",
+   "label": "playingfield",
+   "group": "background",
+   "plane": 0,
+   "score": 0.883,
+   "area": 0.0951,
+   "disparity": 1.7947
+  },
+  {
+   "layer": 9,
+   "file": "09_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0025,
+   "disparity": 1.6875
+  },
+  {
+   "layer": 10,
+   "file": "10_background_tree.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.994,
+   "area": 0.1966,
+   "disparity": 0.6155
+  },
+  {
+   "layer": 11,
+   "file": "11_background_fence.png",
+   "label": "fence-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.939,
+   "area": 0.0147,
+   "disparity": 0.304
+  },
+  {
+   "layer": 12,
+   "file": "12_background_light.png",
+   "label": "light",
+   "group": "background",
+   "plane": -1,
+   "score": 0.984,
+   "area": 0.0066,
+   "disparity": 0.2937
+  },
+  {
+   "layer": 13,
+   "file": "13_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.994,
+   "area": 0.0859,
+   "disparity": 0.0529
+  }
+ ]
+}

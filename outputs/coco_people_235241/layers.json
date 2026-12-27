@@ -1,0 +1,93 @@
+{
+ "image": "coco_people_235241.jpg",
+ "num_segments": 8,
+ "num_layers": 8,
+ "unlabeled_fraction": 0.001,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.4444,
+ "seg_seconds": 7.34,
+ "depth_seconds": 2.23,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_objects_frisbee.png",
+   "label": "frisbee",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0237,
+   "disparity": 8.0915
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1759,
+   "disparity": 6.0099
+  },
+  {
+   "layer": 2,
+   "file": "02_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1425,
+   "disparity": 3.6822
+  },
+  {
+   "layer": 3,
+   "file": "03_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.0067,
+   "disparity": 1.751
+  },
+  {
+   "layer": 4,
+   "file": "04_objects_umbrella.png",
+   "label": "umbrella",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.0351,
+   "disparity": 1.5586
+  },
+  {
+   "layer": 5,
+   "file": "05_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.02,
+   "disparity": 1.4379
+  },
+  {
+   "layer": 6,
+   "file": "06_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.987,
+   "area": 0.0037,
+   "disparity": 1.4201
+  },
+  {
+   "layer": 7,
+   "file": "07_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.5925,
+   "disparity": 0.0
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "image": "coco_animals_100510.jpg",
+ "num_segments": 11,
+ "num_layers": 15,
+ "unlabeled_fraction": 0.066,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.2015,
+ "seg_seconds": 7.11,
+ "depth_seconds": 2.83,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_grass_plane3.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.996,
+   "area": 0.1768,
+   "disparity": 7.8188
+  },
+  {
+   "layer": 1,
+   "file": "01_background_grass_plane2.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.996,
+   "area": 0.1377,
+   "disparity": 6.0852
+  },
+  {
+   "layer": 2,
+   "file": "02_animals_horse.png",
+   "label": "horse",
+   "group": "animals",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.1263,
+   "disparity": 5.2655
+  },
+  {
+   "layer": 3,
+   "file": "03_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0188,
+   "disparity": 4.1068
+  },
+  {
+   "layer": 4,
+   "file": "04_background_grass_plane1.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.996,
+   "area": 0.0708,
+   "disparity": 3.0843
+  },
+  {
+   "layer": 5,
+   "file": "05_background_fence_plane1.png",
+   "label": "fence-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.902,
+   "area": 0.0215,
+   "disparity": 3.0098
+  },
+  {
+   "layer": 6,
+   "file": "06_background_grass_plane0.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.996,
+   "area": 0.0433,
+   "disparity": 1.1649
+  },
+  {
+   "layer": 7,
+   "file": "07_background_tree.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.971,
+   "area": 0.0178,
+   "disparity": 1.1626
+  },
+  {
+   "layer": 8,
+   "file": "08_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0096,
+   "disparity": 0.7639
+  },
+  {
+   "layer": 9,
+   "file": "09_background_wall-wood.png",
+   "label": "wall-wood",
+   "group": "background",
+   "plane": -1,
+   "score": 0.984,
+   "area": 0.1627,
+   "disparity": 0.73
+  },
+  {
+   "layer": 10,
+   "file": "10_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.992,
+   "area": 0.0031,
+   "disparity": 0.5809
+  },
+  {
+   "layer": 11,
+   "file": "11_background_wall.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.694,
+   "area": 0.0161,
+   "disparity": 0.5389
+  },
+  {
+   "layer": 12,
+   "file": "12_background_fence_plane0.png",
+   "label": "fence-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.902,
+   "area": 0.0622,
+   "disparity": 0.5053
+  },
+  {
+   "layer": 13,
+   "file": "13_background_window.png",
+   "label": "window-other",
+   "group": "background",
+   "plane": -1,
+   "score": 0.856,
+   "area": 0.1209,
+   "disparity": 0.4256
+  },
+  {
+   "layer": 14,
+   "file": "14_objects_bench.png",
+   "label": "bench",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.623,
+   "area": 0.0123,
+   "disparity": 0.3503
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "image": "coco_furniture_309678.jpg",
+ "num_segments": 5,
+ "num_layers": 12,
+ "unlabeled_fraction": 0.0026,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.1973,
+ "seg_seconds": 8.21,
+ "depth_seconds": 2.44,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_floor_plane3.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.995,
+   "area": 0.0181,
+   "disparity": 8.8166
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0809,
+   "disparity": 8.4487
+  },
+  {
+   "layer": 2,
+   "file": "02_background_paper_plane3.png",
+   "label": "paper-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.901,
+   "area": 0.0526,
+   "disparity": 8.3931
+  },
+  {
+   "layer": 3,
+   "file": "03_background_food_plane3.png",
+   "label": "food-other-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.834,
+   "area": 0.06,
+   "disparity": 8.3808
+  },
+  {
+   "layer": 4,
+   "file": "04_background_paper_plane2.png",
+   "label": "paper-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.901,
+   "area": 0.0819,
+   "disparity": 7.9305
+  },
+  {
+   "layer": 5,
+   "file": "05_furniture_table.png",
+   "label": "table-merged",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.809,
+   "area": 0.0958,
+   "disparity": 7.0246
+  },
+  {
+   "layer": 6,
+   "file": "06_background_food_plane2.png",
+   "label": "food-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.834,
+   "area": 0.3077,
+   "disparity": 6.9383
+  },
+  {
+   "layer": 7,
+   "file": "07_background_floor_plane2.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.995,
+   "area": 0.0216,
+   "disparity": 6.7708
+  },
+  {
+   "layer": 8,
+   "file": "08_background_paper_plane1.png",
+   "label": "paper-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.901,
+   "area": 0.0363,
+   "disparity": 5.0859
+  },
+  {
+   "layer": 9,
+   "file": "09_background_food_plane1.png",
+   "label": "food-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.834,
+   "area": 0.111,
+   "disparity": 4.1842
+  },
+  {
+   "layer": 10,
+   "file": "10_background_floor_plane1.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.995,
+   "area": 0.0282,
+   "disparity": 3.4326
+  },
+  {
+   "layer": 11,
+   "file": "11_background_floor_plane0.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.995,
+   "area": 0.1058,
+   "disparity": 0.5237
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "image": "coco_people_455448.jpg",
+ "num_segments": 5,
+ "num_layers": 5,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.8161,
+ "seg_seconds": 8.75,
+ "depth_seconds": 5.86,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_objects_cake.png",
+   "label": "cake",
+   "group": "objects",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.3758,
+   "disparity": 8.0705
+  },
+  {
+   "layer": 1,
+   "file": "01_background_paper.png",
+   "label": "paper-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.97,
+   "area": 0.031,
+   "disparity": 6.2055
+  },
+  {
+   "layer": 2,
+   "file": "02_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.3755,
+   "disparity": 4.0575
+  },
+  {
+   "layer": 3,
+   "file": "03_objects_handbag.png",
+   "label": "handbag",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.882,
+   "area": 0.046,
+   "disparity": 1.2105
+  },
+  {
+   "layer": 4,
+   "file": "04_background_floor.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.967,
+   "area": 0.1718,
+   "disparity": 0.0
+  }
+ ]
+}

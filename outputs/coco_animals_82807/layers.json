@@ -1,0 +1,123 @@
+{
+ "image": "coco_animals_82807.jpg",
+ "num_segments": 11,
+ "num_layers": 11,
+ "unlabeled_fraction": 0.0033,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.5953,
+ "seg_seconds": 11.68,
+ "depth_seconds": 4.95,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_objects_cake.png",
+   "label": "cake",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.997,
+   "area": 0.042,
+   "disparity": 15.9174
+  },
+  {
+   "layer": 1,
+   "file": "01_objects_bowl.png",
+   "label": "bowl",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.756,
+   "area": 0.0162,
+   "disparity": 13.408
+  },
+  {
+   "layer": 2,
+   "file": "02_furniture_table.png",
+   "label": "table-merged",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.94,
+   "area": 0.0191,
+   "disparity": 13.1728
+  },
+  {
+   "layer": 3,
+   "file": "03_furniture_dining_table.png",
+   "label": "dining table",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.996,
+   "area": 0.1941,
+   "disparity": 9.984
+  },
+  {
+   "layer": 4,
+   "file": "04_animals_dog.png",
+   "label": "dog",
+   "group": "animals",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.2227,
+   "disparity": 6.3968
+  },
+  {
+   "layer": 5,
+   "file": "05_furniture_chair.png",
+   "label": "chair",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.684,
+   "area": 0.0895,
+   "disparity": 3.5553
+  },
+  {
+   "layer": 6,
+   "file": "06_background_floor.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.929,
+   "area": 0.0702,
+   "disparity": 0.3987
+  },
+  {
+   "layer": 7,
+   "file": "07_background_window.png",
+   "label": "window-other",
+   "group": "background",
+   "plane": -1,
+   "score": 0.507,
+   "area": 0.2543,
+   "disparity": 0.1273
+  },
+  {
+   "layer": 8,
+   "file": "08_background_light.png",
+   "label": "light",
+   "group": "background",
+   "plane": -1,
+   "score": 0.95,
+   "area": 0.0027,
+   "disparity": 0.0869
+  },
+  {
+   "layer": 9,
+   "file": "09_background_door.png",
+   "label": "door-stuff",
+   "group": "background",
+   "plane": -1,
+   "score": 0.945,
+   "area": 0.0319,
+   "disparity": 0.0
+  },
+  {
+   "layer": 10,
+   "file": "10_background_wall.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.984,
+   "area": 0.0573,
+   "disparity": 0.0
+  }
+ ]
+}

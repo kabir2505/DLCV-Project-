@@ -1,0 +1,163 @@
+{
+ "image": "stylized_the-market.jpg",
+ "num_segments": 9,
+ "num_layers": 15,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.0658,
+ "seg_seconds": 9.72,
+ "depth_seconds": 2.63,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_tree_plane3.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.98,
+   "area": 0.079,
+   "disparity": 6.8286
+  },
+  {
+   "layer": 1,
+   "file": "01_background_tree_plane2.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.98,
+   "area": 0.0668,
+   "disparity": 5.3808
+  },
+  {
+   "layer": 2,
+   "file": "02_background_building.png",
+   "label": "building-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.717,
+   "area": 0.0565,
+   "disparity": 5.1878
+  },
+  {
+   "layer": 3,
+   "file": "03_background_fruit.png",
+   "label": "fruit",
+   "group": "background",
+   "plane": -1,
+   "score": 0.674,
+   "area": 0.0191,
+   "disparity": 5.166
+  },
+  {
+   "layer": 4,
+   "file": "04_background_floor.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.586,
+   "area": 0.028,
+   "disparity": 5.1567
+  },
+  {
+   "layer": 5,
+   "file": "05_objects_teddy_bear.png",
+   "label": "teddy bear",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.892,
+   "area": 0.0165,
+   "disparity": 4.7359
+  },
+  {
+   "layer": 6,
+   "file": "06_furniture_table.png",
+   "label": "table-merged",
+   "group": "furniture",
+   "plane": -1,
+   "score": 0.792,
+   "area": 0.0261,
+   "disparity": 4.7354
+  },
+  {
+   "layer": 7,
+   "file": "07_background_wall_plane2.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.978,
+   "area": 0.087,
+   "disparity": 4.7305
+  },
+  {
+   "layer": 8,
+   "file": "08_background_stairs_plane2.png",
+   "label": "stairs",
+   "group": "background",
+   "plane": 2,
+   "score": 0.93,
+   "area": 0.0437,
+   "disparity": 4.7192
+  },
+  {
+   "layer": 9,
+   "file": "09_background_stairs_plane1.png",
+   "label": "stairs",
+   "group": "background",
+   "plane": 1,
+   "score": 0.93,
+   "area": 0.0203,
+   "disparity": 3.654
+  },
+  {
+   "layer": 10,
+   "file": "10_background_tree_plane1.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.98,
+   "area": 0.1464,
+   "disparity": 3.4606
+  },
+  {
+   "layer": 11,
+   "file": "11_background_wall_plane1.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.978,
+   "area": 0.2504,
+   "disparity": 3.2683
+  },
+  {
+   "layer": 12,
+   "file": "12_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.704,
+   "area": 0.008,
+   "disparity": 1.5226
+  },
+  {
+   "layer": 13,
+   "file": "13_background_stairs_plane0.png",
+   "label": "stairs",
+   "group": "background",
+   "plane": 0,
+   "score": 0.93,
+   "area": 0.0118,
+   "disparity": 1.1709
+  },
+  {
+   "layer": 14,
+   "file": "14_background_wall_plane0.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.978,
+   "area": 0.1405,
+   "disparity": 0.9815
+  }
+ ]
+}

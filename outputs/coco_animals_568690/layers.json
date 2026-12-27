@@ -1,0 +1,113 @@
+{
+ "image": "coco_animals_568690.jpg",
+ "num_segments": 6,
+ "num_layers": 10,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.3174,
+ "seg_seconds": 10.61,
+ "depth_seconds": 5.87,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_furniture_toilet.png",
+   "label": "toilet",
+   "group": "furniture",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.2526,
+   "disparity": 6.2664
+  },
+  {
+   "layer": 1,
+   "file": "01_background_floor_plane1.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.1254,
+   "disparity": 5.0857
+  },
+  {
+   "layer": 2,
+   "file": "02_animals_cat.png",
+   "label": "cat",
+   "group": "animals",
+   "plane": -1,
+   "score": 1.0,
+   "area": 0.0489,
+   "disparity": 4.5712
+  },
+  {
+   "layer": 3,
+   "file": "03_background_curtain_plane1.png",
+   "label": "curtain",
+   "group": "background",
+   "plane": 1,
+   "score": 0.998,
+   "area": 0.122,
+   "disparity": 4.5505
+  },
+  {
+   "layer": 4,
+   "file": "04_background_wall_plane1.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.998,
+   "area": 0.0777,
+   "disparity": 3.8351
+  },
+  {
+   "layer": 5,
+   "file": "05_background_wall-tile_plane1.png",
+   "label": "wall-tile",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.0107,
+   "disparity": 3.7948
+  },
+  {
+   "layer": 6,
+   "file": "06_background_curtain_plane0.png",
+   "label": "curtain",
+   "group": "background",
+   "plane": 0,
+   "score": 0.998,
+   "area": 0.0564,
+   "disparity": 2.8495
+  },
+  {
+   "layer": 7,
+   "file": "07_background_floor_plane0.png",
+   "label": "floor-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.997,
+   "area": 0.0402,
+   "disparity": 2.8046
+  },
+  {
+   "layer": 8,
+   "file": "08_background_wall_plane0.png",
+   "label": "wall-other-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.998,
+   "area": 0.2054,
+   "disparity": 2.7008
+  },
+  {
+   "layer": 9,
+   "file": "09_background_wall-tile_plane0.png",
+   "label": "wall-tile",
+   "group": "background",
+   "plane": 0,
+   "score": 0.997,
+   "area": 0.0606,
+   "disparity": 1.9815
+  }
+ ]
+}

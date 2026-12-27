@@ -1,0 +1,133 @@
+{
+ "image": "stylized_autumn-run.jpg",
+ "num_segments": 6,
+ "num_layers": 12,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.0147,
+ "seg_seconds": 12.63,
+ "depth_seconds": 4.77,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_grass_plane3.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 3,
+   "score": 0.96,
+   "area": 0.0355,
+   "disparity": 6.4078
+  },
+  {
+   "layer": 1,
+   "file": "01_background_water_plane3.png",
+   "label": "water-other",
+   "group": "background",
+   "plane": 3,
+   "score": 0.763,
+   "area": 0.0141,
+   "disparity": 6.3051
+  },
+  {
+   "layer": 2,
+   "file": "02_background_water_plane2.png",
+   "label": "water-other",
+   "group": "background",
+   "plane": 2,
+   "score": 0.763,
+   "area": 0.0433,
+   "disparity": 4.8243
+  },
+  {
+   "layer": 3,
+   "file": "03_background_grass_plane2.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.96,
+   "area": 0.0705,
+   "disparity": 4.6599
+  },
+  {
+   "layer": 4,
+   "file": "04_background_tree_plane2.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 2,
+   "score": 0.997,
+   "area": 0.2043,
+   "disparity": 4.2258
+  },
+  {
+   "layer": 5,
+   "file": "05_objects_teddy_bear.png",
+   "label": "teddy bear",
+   "group": "objects",
+   "plane": -1,
+   "score": 0.894,
+   "area": 0.0089,
+   "disparity": 4.0398
+  },
+  {
+   "layer": 6,
+   "file": "06_background_tree_plane1.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.997,
+   "area": 0.0414,
+   "disparity": 3.2911
+  },
+  {
+   "layer": 7,
+   "file": "07_background_grass_plane1.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 1,
+   "score": 0.96,
+   "area": 0.0387,
+   "disparity": 2.5335
+  },
+  {
+   "layer": 8,
+   "file": "08_background_tree_plane0.png",
+   "label": "tree-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.997,
+   "area": 0.036,
+   "disparity": 0.6889
+  },
+  {
+   "layer": 9,
+   "file": "09_background_grass_plane0.png",
+   "label": "grass-merged",
+   "group": "background",
+   "plane": 0,
+   "score": 0.96,
+   "area": 0.0614,
+   "disparity": 0.5817
+  },
+  {
+   "layer": 10,
+   "file": "10_background_mountain.png",
+   "label": "mountain-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.822,
+   "area": 0.0103,
+   "disparity": 0.0614
+  },
+  {
+   "layer": 11,
+   "file": "11_background_sky.png",
+   "label": "sky-other-merged",
+   "group": "background",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.4356,
+   "disparity": 0.0
+  }
+ ]
+}

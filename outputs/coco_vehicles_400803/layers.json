@@ -1,0 +1,53 @@
+{
+ "image": "coco_vehicles_400803.jpg",
+ "num_segments": 3,
+ "num_layers": 4,
+ "unlabeled_fraction": 0.0,
+ "partition_ok": true,
+ "recon_max_error": 0.0,
+ "inpainted_fraction": 0.2425,
+ "seg_seconds": 8.55,
+ "depth_seconds": 2.44,
+ "layers": [
+  {
+   "layer": 0,
+   "file": "00_background_sea_plane3.png",
+   "label": "sea",
+   "group": "background",
+   "plane": 3,
+   "score": 0.993,
+   "area": 0.1123,
+   "disparity": 21.9343
+  },
+  {
+   "layer": 1,
+   "file": "01_people_person.png",
+   "label": "person",
+   "group": "people",
+   "plane": -1,
+   "score": 0.995,
+   "area": 0.0075,
+   "disparity": 3.48
+  },
+  {
+   "layer": 2,
+   "file": "02_vehicles_boat.png",
+   "label": "boat",
+   "group": "vehicles",
+   "plane": -1,
+   "score": 0.999,
+   "area": 0.2223,
+   "disparity": 3.1233
+  },
+  {
+   "layer": 3,
+   "file": "03_background_sea_plane0.png",
+   "label": "sea",
+   "group": "background",
+   "plane": 0,
+   "score": 0.993,
+   "area": 0.6579,
+   "disparity": 1.1691
+  }
+ ]
+}
